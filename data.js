@@ -252,7 +252,7 @@ export const data = {
         apartmentH: '3200',
         floorW: '9850',
         floorH: '6000',
-        available: true,
+        available: false,
         appLink: 'A13',
         appCss: 'app-A13',
         price_no_vat: '€ 206 827,9167',   

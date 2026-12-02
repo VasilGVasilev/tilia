@@ -89,7 +89,7 @@ export const dataGarage = {
         size: '23,41',
         price: '€ 32 000',
         extra: '',
-        available: true,
+        available: false,
     },
     garage12: {
         title: 'Гараж 12',
@@ -113,7 +113,7 @@ export const dataGarage = {
         size: '27,47',
         price: '€ 34 000',
         extra: '',
-        available: true,
+        available: false,
     },
     garage15: {
         title: 'Гараж 15',
